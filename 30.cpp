@@ -1,0 +1,44 @@
+#include <iostream>
+using namespace std;
+
+int main()
+{
+    int n;
+
+    // Õ·ﬁ… ·÷„«‰ ≈œŒ«· —ﬁ„ ’ÕÌÕ ≈ÌÃ«»Ì
+    while (true)
+    {
+        cout << "Enter Num: ";
+        if (cin >> n) // «· √ﬂœ „‰ √‰ «·≈œŒ«· —ﬁ„
+        {
+            if (n <= 0)
+            {
+                cout << "Factorial must be a positive number!" << endl;
+            }
+            else
+            {
+                break; // «·≈œŒ«· ’ÕÌÕ° ‰Œ—Ã „‰ «·Õ·ﬁ…
+            }
+        }
+        else
+        {
+            cout << "Invalid input! Please enter a number." << endl;
+            cin.clear(); //  ’ÕÌÕ Õ«·… cin
+            cin.ignore(10000, '\n'); //  Ã«Â· «·≈œŒ«· «·Œ«ÿ∆
+        }
+    }
+
+    // Õ”«» «·⁄«„·Ì…
+    int counter = n + 1;
+    int Factorial = 1;
+
+    while (counter > 1)
+    {
+        counter = counter - 1;
+        Factorial = Factorial * counter;
+    }
+
+    cout << "Factorial: " << Factorial << endl;
+
+    return 0;
+}
